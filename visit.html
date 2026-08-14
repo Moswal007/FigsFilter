@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit — Fig &amp; Filter</title>
+  <meta name="description" content="Find Fig & Filter at 8 Chalk Lane (corner of Weaver Street). Open Tuesday to Sunday. Kitchen closes 3:30pm daily.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Fig &amp; <span>Filter</span></a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="visit.html" aria-current="page">Visit</a></li>
+          <li><a class="btn btn-primary" href="catering.html">Catering</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container">
+      <h1 class="page-title">Visit us</h1>
+      <div class="two-col">
+        <div class="reason">
+          <p class="lede"><strong>Fig &amp; Filter</strong><br>8 Chalk Lane (corner of Weaver Street)</p>
+          <p>We're the corner shopfront with the deep-green window frames, halfway down Chalk Lane, with the fig tree visible through the side gate. If you can see the takeaway menu lettered on the glass, you're in the right place.</p>
+        </div>
+        <div class="photo-frame lead-media">
+          <img class="photo photo-16x9" src="images/storefront.jpg" alt="The Fig &amp; Filter corner shopfront with deep-green window frames and a pavement table">
+        </div>
+      </div>
+    </section>
+
+    <section class="section container two-col-left">
+      <h2 class="section-title">Opening hours</h2>
+      <table class="data-table">
+        <thead>
+          <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday</td><td>Closed</td></tr>
+          <tr><td>Tuesday – Friday</td><td>7:30am – 5:00pm</td></tr>
+          <tr><td>Saturday – Sunday</td><td>8:00am – 5:00pm</td></tr>
+        </tbody>
+      </table>
+      <p class="dietary-key">Kitchen closes 3:30pm daily. Public holidays: check our door or email us.</p>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">Getting here</h2>
+      <ul class="info-list">
+        <li><strong>On foot or bike:</strong> bike racks are directly outside; the courtyard has space for prams.</li>
+        <li><strong>By train:</strong> eight minutes' walk from Weaver Street station — exit toward the market, then second left.</li>
+        <li><strong>By bus:</strong> routes 14 and 62 stop at the top of Chalk Lane.</li>
+        <li><strong>By car:</strong> street parking on Weaver Street is free for the first hour; there's a paid car park behind the market, four minutes' walk.</li>
+      </ul>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">Contact</h2>
+      <ul class="info-list">
+        <li>Email: <a href="mailto:hello@figandfilter.example">hello@figandfilter.example</a></li>
+        <li>Phone: <a href="tel:+15550142286">(555) 014-2286</a></li>
+        <li>Catering enquiries: <a href="mailto:catering@figandfilter.example">catering@figandfilter.example</a></li>
+      </ul>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">Good to know</h2>
+      <p>The courtyard is dog-friendly; inside is not (sorry — kitchen rules). Big tables can be reserved for groups of six or more by email.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Opening hours</h4>
+          <p>Tue – Fri: 7:30am – 5:00pm<br>Sat – Sun: 8:00am – 5:00pm<br>Monday: Closed</p>
+        </div>
+        <div>
+          <h4>Address</h4>
+          <p>8 Chalk Lane (corner of Weaver Street)</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="visit.html">Get in touch</a></li>
+            <li><a class="link-arrow" href="catering.html">Order catering</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year"></span> Fig &amp; Filter. Roasted here. Baked here. Poured for you.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+    }
+  </script>
+</body>
+</html>

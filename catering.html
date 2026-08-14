@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catering — Fig &amp; Filter</title>
+  <meta name="description" content="Office coffee, morning tea, and full spreads from Fig & Filter. Everything made the same morning it's delivered, free within 5km.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Fig &amp; <span>Filter</span></a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a class="btn btn-primary" href="catering.html" aria-current="page">Catering</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container">
+      <h1 class="page-title">Catering</h1>
+      <p class="lede menu-intro">We cater meetings, workshops, and office mornings within a 5km radius. Everything is made in our kitchen the same morning it's delivered. Order by 2:00pm the day before; for the Full Spread, give us two working days.</p>
+
+      <div class="pkg-grid section-gap">
+        <article class="pkg">
+          <h3>The Coffee Run</h3>
+          <p class="price">$9 per person</p>
+          <p>For meetings that just need good coffee.</p>
+          <ul>
+            <li>A 2.5L flask of batch-brew filter per 8 people</li>
+            <li>Oat and dairy milk, cups, and sugar included</li>
+            <li>Add a flask of chai for $12</li>
+          </ul>
+        </article>
+        <article class="pkg">
+          <h3>The Morning Tea</h3>
+          <p class="price">$16 per person</p>
+          <p>The one most offices reorder.</p>
+          <ul>
+            <li>Batch-brew filter as above</li>
+            <li>Two bakery items per person (croissants, scones, cookie of the day)</li>
+            <li>Seasonal fruit platter</li>
+            <li>Minimum 6 people</li>
+          </ul>
+        </article>
+        <article class="pkg">
+          <h3>The Full Spread</h3>
+          <p class="price">$28 per person</p>
+          <p>For workshops, planning days, and celebrations.</p>
+          <ul>
+            <li>Everything in The Morning Tea</li>
+            <li>Sandwich platter (halloumi and roast vegetable, chicken schnitzel)</li>
+            <li>Fresh orange juice and house lemonade</li>
+            <li>Minimum 10 people, two working days' notice</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="two-col">
+        <div class="reason">
+          <h2 class="section-title">How to order</h2>
+          <p>Email <a class="link-arrow" href="mailto:catering@figandfilter.example">catering@figandfilter.example</a> with your date, headcount, delivery address, and any dietary needs. We confirm within one working day. Delivery is free within 5km; we drop off, set up, and collect the kit the same afternoon.</p>
+          <p><a class="btn btn-primary" href="mailto:catering@figandfilter.example">Order catering</a></p>
+        </div>
+        <div class="photo-frame lead-media">
+          <img class="photo photo-3x2" src="images/catering-spread.jpg" alt="A catering spread of filled croissants and canapés on serving stands">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Opening hours</h4>
+          <p>Tue – Fri: 7:30am – 5:00pm<br>Sat – Sun: 8:00am – 5:00pm<br>Monday: Closed</p>
+        </div>
+        <div>
+          <h4>Address</h4>
+          <p>8 Chalk Lane (corner of Weaver Street)</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="visit.html">Get in touch</a></li>
+            <li><a class="link-arrow" href="catering.html">Order catering</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year"></span> Fig &amp; Filter. Roasted here. Baked here. Poured for you.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+    }
+  </script>
+</body>
+</html>

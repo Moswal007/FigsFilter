@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Fig &amp; Filter</title>
+  <meta name="description" content="Coffee, not coffee, all-day kitchen, and bakery at Fig & Filter. Prices include tax; the kitchen closes at 3:30pm.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Fig &amp; <span>Filter</span></a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a class="btn btn-primary" href="catering.html">Catering</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container">
+      <h1 class="page-title">Menu</h1>
+      <p class="menu-intro">Dietary markers: (V) vegetarian · (VG) vegan · (GF) gluten-free. Prices include tax.</p>
+
+      <section class="menu-section" aria-labelledby="coffee">
+        <h2 class="sub-title" id="coffee">Coffee</h2>
+        <table class="menu-table">
+          <thead>
+            <tr><th class="item-head">Item</th><th class="item-head">Price</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="item-name">Espresso</span></td><td class="price">$3.50</td></tr>
+            <tr><td><span class="item-name">Long black</span></td><td class="price">$4.00</td></tr>
+            <tr><td><span class="item-name">Flat white</span></td><td class="price">$5.00</td></tr>
+            <tr><td><span class="item-name">Latte</span></td><td class="price">$5.00</td></tr>
+            <tr><td><span class="item-name">Cappuccino</span></td><td class="price">$5.00</td></tr>
+            <tr><td><span class="item-name">Filter of the week</span><span class="desc">Ask what's on</span></td><td class="price">$6.00</td></tr>
+            <tr><td><span class="item-name">Iced latte</span></td><td class="price">$6.00</td></tr>
+            <tr><td><span class="item-name">Extra shot / oat or soy milk</span></td><td class="price">+$0.80</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="menu-section" aria-labelledby="not-coffee">
+        <h2 class="sub-title" id="not-coffee">Not Coffee</h2>
+        <table class="menu-table">
+          <thead>
+            <tr><th class="item-head">Item</th><th class="item-head">Price</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="item-name">Loose-leaf tea</span><span class="desc">English breakfast, sencha, chamomile</span></td><td class="price">$4.50</td></tr>
+            <tr><td><span class="item-name">Chai latte</span></td><td class="price">$5.50</td></tr>
+            <tr><td><span class="item-name">Fresh orange juice</span></td><td class="price">$6.00</td></tr>
+            <tr><td><span class="item-name">House-made lemonade with fig syrup</span></td><td class="price">$5.50</td></tr>
+            <tr><td><span class="item-name">Hot chocolate</span></td><td class="price">$5.00</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="menu-section" aria-labelledby="kitchen">
+        <h2 class="sub-title" id="kitchen">All-Day Kitchen</h2>
+        <table class="menu-table">
+          <thead>
+            <tr><th class="item-head">Item</th><th class="item-head">Price</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="item-name">Sourdough toast, cultured butter, house jam (V)</span></td><td class="price">$8.00</td></tr>
+            <tr><td><span class="item-name">Granola, yoghurt, seasonal fruit (V, GF)</span></td><td class="price">$12.00</td></tr>
+            <tr><td><span class="item-name">Mushrooms on toast, poached egg, herbs (V)</span></td><td class="price">$16.00</td></tr>
+            <tr><td><span class="item-name">Fig &amp; Filter big breakfast</span></td><td class="price">$22.00</td></tr>
+            <tr><td><span class="item-name">Halloumi and roast-vegetable sandwich (V)</span></td><td class="price">$14.00</td></tr>
+            <tr><td><span class="item-name">Chicken schnitzel sandwich, slaw, pickles</span></td><td class="price">$16.00</td></tr>
+            <tr><td><span class="item-name">Soup of the day with sourdough</span><span class="desc">Ask what's on</span></td><td class="price">$12.00</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="bakery-flex">
+        <section class="menu-section" aria-labelledby="bakery" style="border-top:none;padding-top:0;">
+          <h2 class="sub-title" id="bakery">Bakery</h2>
+          <table class="menu-table">
+            <thead>
+              <tr><th class="item-head">Item</th><th class="item-head">Price</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="item-name">Butter croissant (V)</span></td><td class="price">$4.50</td></tr>
+              <tr><td><span class="item-name">Almond croissant (V)</span><span class="desc">Until they run out</span></td><td class="price">$6.00</td></tr>
+              <tr><td><span class="item-name">Fig and walnut scone (V)</span></td><td class="price">$5.00</td></tr>
+              <tr><td><span class="item-name">Banana bread, toasted (V, GF)</span></td><td class="price">$6.50</td></tr>
+              <tr><td><span class="item-name">Cookie of the day (V)</span></td><td class="price">$4.00</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <div class="photo-frame" style="margin-top:0;">
+          <img class="photo photo-3x2" src="images/menu-flatlay.jpg" alt="A croissant and two lattes on a wooden table, seen from above">
+        </div>
+      </div>
+
+      <p class="dietary-key">The kitchen closes at 3:30pm; coffee and bakery run until close.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Opening hours</h4>
+          <p>Tue – Fri: 7:30am – 5:00pm<br>Sat – Sun: 8:00am – 5:00pm<br>Monday: Closed</p>
+        </div>
+        <div>
+          <h4>Address</h4>
+          <p>8 Chalk Lane (corner of Weaver Street)</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="visit.html">Get in touch</a></li>
+            <li><a class="link-arrow" href="catering.html">Order catering</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year"></span> Fig &amp; Filter. Roasted here. Baked here. Poured for you.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+    }
+  </script>
+</body>
+</html>
